@@ -447,6 +447,55 @@ footer .fso .so{width:38px;height:38px;border-radius:12px}footer .fso .so svg{wi
 @media (max-width:560px){.rtk-static .rtk-rt b{font-size:18px}.rtk-static .rtk-qr{width:140px}.rtk-static b{font-size:14.5px}}
 .tk .face.bk{background:linear-gradient(160deg,#0d5a3f,#063b29 45%,#04291c);box-shadow:inset 0 0 0 8px transparent,inset 0 0 0 9px rgba(243,212,136,.32),0 40px 70px -30px rgba(3,42,29,.6)}
 .tk .face.bk .qr{border:2px solid #d4a548}
+/* ===== mobile polish ===== */
+@media (max-width:640px){
+  section{padding:56px 0}
+  .sec-h{margin-bottom:32px}.sec-h h2{font-size:26px}.sec-h p{font-size:15.5px}
+  .hero{padding:96px 0 44px}
+  h1{font-size:34px;margin:14px 0 10px}
+  .lead{font-size:16px;margin-bottom:22px}
+  .chips{margin-top:22px;gap:8px}.chip{font-size:12.5px;padding:7px 10px}
+  .stores{gap:10px}.store{padding:10px 14px}
+  /* hero visual: ticket only, centered & readable */
+  .phones{height:auto;max-width:none;padding:26px 0 30px;display:flex;justify-content:center}
+  .phones .p1,.phones .glow{display:none}
+  .phones .rtk{position:relative;left:auto;top:auto;width:min(290px,86vw);transform:rotate(-3deg);padding:7px;border-radius:30px}
+  .phones .rtk .rtk-in{padding:13px;border-radius:24px}
+  .phones .rtk .rtk-hd img{height:32px}
+  .phones .rtk .rtk-qr{width:132px}
+  .phones .rtk b{font-size:14px}.phones .rtk small{font-size:10.5px}
+  .phones .rtk .rtk-rt b{font-size:18px}
+  .phones .rtk .rtk-tm b{font-size:12px}
+  .phones .rtk .rtk-btn{font-size:12px;padding:9px}
+  .hok{position:absolute;left:50%;right:auto;bottom:0;transform:translateX(-50%);animation:none}
+  /* features: compact centred tiles */
+  .ft{text-align:center;padding:16px 12px}.ft .ic{margin:0 auto 10px;width:44px;height:44px}
+  .ft h3{font-size:14.5px}.ft p{font-size:12.5px}
+  /* partners */
+  .co{flex-basis:72%}
+  /* screenshots: swipe row instead of tall stack */
+  .shots{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 10px;margin:0 -20px;scrollbar-width:none}
+  .shots::-webkit-scrollbar{display:none}
+  .shots .phone{flex:0 0 200px;width:200px;scroll-snap-align:center;border-radius:34px;padding:8px}
+  .shots .phone img{border-radius:27px}
+  .shots:before,.shots:after{content:"";flex:0 0 calc(50% - 120px)}
+  /* wallet */
+  .wgrid{gap:28px}.wphone{width:260px;height:540px}
+  .wbtns{gap:8px}.awb,.wbtns .btn{flex:1 1 auto;justify-content:center}
+  /* cta */
+  .cta{padding-bottom:56px}
+  .cta-box{padding:32px 20px;border-radius:26px;gap:20px}
+  .logo-card{max-width:150px;padding:18px;order:-1}
+  /* support: 2x2 compact */
+  .sgrid{grid-template-columns:1fr 1fr;gap:10px}
+  .sc{padding:16px 14px;border-radius:18px;text-align:center;align-items:center}
+  .sc .si{width:42px;height:42px;margin-bottom:4px}
+  .sc b{font-size:15px}.sc span{font-size:12.5px;line-height:1.5}.sc em{font-size:12.5px}
+  .social{margin-top:32px}.sicons{gap:8px}.so{width:44px;height:44px;border-radius:14px}
+  details{padding:2px 16px}summary{font-size:15.5px;padding:14px 0}
+  footer .wrap{justify-content:center;text-align:center}footer nav{justify-content:center;gap:14px 18px}
+}
+@media (max-width:640px){.phones{padding-bottom:64px}.hok{bottom:6px}.wpass .pf b{white-space:nowrap;font-size:12px}}
 
 </style>
 </head>
