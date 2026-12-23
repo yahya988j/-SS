@@ -496,6 +496,24 @@ footer .fso .so{width:38px;height:38px;border-radius:12px}footer .fso .so svg{wi
   footer .wrap{justify-content:center;text-align:center}footer nav{justify-content:center;gap:14px 18px}
 }
 @media (max-width:640px){.phones{padding-bottom:64px}.hok{bottom:6px}.wpass .pf b{white-space:nowrap;font-size:12px}}
+/* mobile hero v2 */
+@media (max-width:640px){
+  .hd .wrap{height:64px}.hd .logo img{height:38px}
+  .hero{padding:84px 0 26px}
+  .tag{font-size:12px;padding:5px 12px}
+  h1{font-size:31px;line-height:1.3;margin:12px 0 8px}
+  .lead{font-size:15px;line-height:1.75;margin-bottom:18px}
+  .stores{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+  .store{min-width:0;padding:10px 12px;gap:9px;border-radius:14px}
+  .store svg{width:24px;height:24px}
+  .store small{font-size:10.5px;white-space:nowrap}.store b{font-size:16px}
+  .web-link{font-size:14px}
+  .chips{flex-wrap:nowrap;justify-content:center;gap:6px;margin-top:16px}
+  .chip{font-size:11.5px;padding:6px 9px;gap:6px;white-space:nowrap}.chip i{width:18px;height:18px;font-size:10px}
+  .chips .chip:nth-child(3){display:none}
+  .phones{padding:18px 0 58px}
+  .phones .rtk{width:min(262px,78vw)}
+}
 
 </style>
 </head>
@@ -794,9 +812,9 @@ footer .fso .so{width:38px;height:38px;border-radius:12px}footer .fso .so svg{wi
   function apply(a,i){
     var A=$('[data-android]'),I=$('[data-ios]');
     if(a){A.href=a;A.target='_blank';A.rel='noopener';A.querySelector('[data-asub]').textContent='حمّل التطبيق لـ'}
-    else{A.href=CFG.webApp;A.removeAttribute('target');A.querySelector('[data-asub]').textContent='قريباً على Google Play — جرّبه الآن'}
+    else{A.href=CFG.webApp;A.removeAttribute('target');A.querySelector('[data-asub]').textContent='قريباً على Google Play'}
     if(i){I.href=i;I.target='_blank';I.rel='noopener';I.querySelector('[data-isub]').textContent='حمّله من App Store'}
-    else{I.href=CFG.webApp;I.removeAttribute('target');I.querySelector('[data-isub]').textContent='قريباً — استخدم نسخة الويب'}
+    else{I.href=CFG.webApp;I.removeAttribute('target');I.querySelector('[data-isub]').textContent='قريباً على App Store'}
     A.classList.toggle('hl',isA);I.classList.toggle('hl',isI);
     var box=$('[data-stores2]');box.innerHTML='';[A,I].forEach(function(x){box.appendChild(x.cloneNode(true))});
   }
